@@ -416,6 +416,11 @@ window.VAYNO_I18N = {
         "Product catalogue": { ar: "كتالوج المنتجات", ckb: "کەتەلۆگی بەرهەمەکان" },
         "Instagram ordering": { ar: "الطلب عبر إنستغرام", ckb: "داواکردن بە ئینستاگرام" },
 
+        // Planorwise
+        "Desktop app · Windows": { ar: "تطبيق سطح المكتب · ويندوز", ckb: "ئەپی دێسکتۆپ · ویندۆز" },
+        "Focus timer": { ar: "مؤقّت التركيز", ckb: "کاتژمێری سەرنجدان" },
+        "Flashcards": { ar: "بطاقات تعليمية", ckb: "کارتی فێربوون" },
+
         // X Barber
         "Booking system · Web app": { ar: "نظام حجز · تطبيق ويب", ckb: "سیستەمی نۆرەگرتن · ئەپی وێب" },
         "Online booking": { ar: "حجز عبر الإنترنت", ckb: "نۆرەگرتنی ئۆنلاین" },

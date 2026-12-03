@@ -129,6 +129,16 @@
         "Product catalogue",
         "Instagram ordering"
       ]
+    },
+    {
+      "name": "Planorwise",
+      "category": "Desktop app · Windows",
+      "imageUrl": "/assets/projects/planorwise-logo.jpg",
+      "portfolioUrl": "https://planorwise.vercel.app/",
+      "tags": [
+        "Focus timer",
+        "Flashcards"
+      ]
     }
   ],
   "team": [

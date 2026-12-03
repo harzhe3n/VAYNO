@@ -119,6 +119,16 @@
           }
         ]
       }
+    },
+    {
+      "name": "Marya Design",
+      "category": "Online store · Website development",
+      "imageUrl": "/assets/projects/maryadesign-logo.jpg",
+      "portfolioUrl": "https://maryadesgin.vercel.app/",
+      "tags": [
+        "Product catalogue",
+        "Instagram ordering"
+      ]
     }
   ],
   "team": [

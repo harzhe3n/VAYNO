@@ -3174,3 +3174,12 @@ html[dir="rtl"] .slide-hand::before { right: 50%; left: auto; background: linear
 .hero-title, #journey .section-title, #journey .introduction h2 { font-weight: 700; letter-spacing: -.03em; }
 #journey .project-card-copy h3, .member-card h3, .project-inquiry h3, .services.journey-panel .service-card-title,
 .assistant-panel-header h2, .case-study-header h2, .case-study-copy h4 { letter-spacing: -.015em; }
+
+/* ---- Four projects fit side by side on wider screens ----
+   Each card takes a quarter of the row, so none is cut off at the edges, and
+   the padding leaves room for the hover lift and shadows. */
+@media (min-width: 1024px) {
+    .projects.journey-panel .project-track-viewport { padding: 14px 0 36px; }
+    .projects.journey-panel .project-track-group { gap: 20px; padding: 0 12px; }
+    #journey .projects .project-card { flex-basis: clamp(220px, calc((min(1320px, 100vw - 72px) - 84px) / 4), 340px); }
+}
